@@ -26,8 +26,8 @@
   },
   "homepage": "https://github.com/communitiesuk/epb-frontend-smoke-tests#readme",
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "cypress": "^16.5.1",
+    "@biomejs/biome": "2.6.11",
+    "cypress": "^16.6.0",
     "cypress-failed-log": "^2.9.2"
   },
   "allowScripts": {
