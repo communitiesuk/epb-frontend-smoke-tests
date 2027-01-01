@@ -8,7 +8,7 @@ workflows:
         - 'actions/setup-node@v7.2.0'
     '.github/workflows/main.yml':
         - 'actions/checkout@v7.0.1'
-        - 'communitiesuk/epb-post-cypress-failures-to-slack@v1.3.1'
+        - 'communitiesuk/epb-post-cypress-failures-to-slack@v1.3.2'
         - 'cypress-io/github-action@v7.4.11'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -21,9 +21,9 @@ dependencies:
         commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
-    'communitiesuk/epb-post-cypress-failures-to-slack@v1.3.1':
-        ref: 'v1.3.1'
-        commit: 'sha1-75a7cd3d1124a28140d7c88ebaa22ff0b781c58d'
+    'communitiesuk/epb-post-cypress-failures-to-slack@v1.3.2':
+        ref: 'v1.3.2'
+        commit: 'sha1-a9f2adb9dc743ea0def4f812bbb9d71058f37c25'
         owner_id: 12797589
         repo_id: 457811164
     'cypress-io/github-action@v7.4.11':
